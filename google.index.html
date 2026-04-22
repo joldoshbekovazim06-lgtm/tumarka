@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя ❤️</title>
+
+<style>
+    .photo {
+  position: relative;
+  width: 230px;
+  overflow: hidden;
+  border-radius: 15px;
+  margin: 10px;
+  display: inline-block;
+}
+
+.photo img {
+  width: 100%;
+  display: block;
+  transition: 0.3s;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  transform: translateY(100%);
+  transition: 0.3s;
+}
+
+.photo:hover .overlay {
+  transform: translateY(0);
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fb2a2a);
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* заголовок */
+header {
+    padding: 30px;
+    font-size: 30px;
+    font-weight: bold;
+    animation: fadeIn 2s ease;
+}
+
+/* галерея */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s forwards;
+}
+.zoom-img {
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+.zoom-img:nover {
+    transform: scale(1.2);
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
+.gallery img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: translateY(0) scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.gallery img:nth-child(1) { animation-delay: 0.2s; }
+.gallery img:nth-child(2) { animation-delay: 0.4s; }
+.gallery img:nth-child(3) { animation-delay: 0.6s; }
+.gallery img:nth-child(4) { animation-delay: 0.8s; }
+.gallery img:nth-child(5) { animation-delay: 1s; }
+.gallery img:nth-child(6) { animation-delay: 1.2s; }
+.gallery img:nth-child(7) { animation-delay: 1.4s; }
+.gallery img:nth-child(8) { animation-delay: 1.6s; }
+.gallery img:nth-child(9) { animation-delay: 1.8s; }
+.gallery img:nth-child(10){ animation-delay: 2s; }
+
+/* текст */
+.message {
+    margin: 30px;
+    font-size: 20px;
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* кнопки */
+.buttons {
+    margin: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: #28a745;
+    color: white;
+}
+
+#noBtn {
+    background: #dc3545;
+    color: white;
+    position: relative;
+}
+
+/* сердечки */
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 20px;
+    animation: floatUp 3s linear infinite;
+}
+
+/* анимации */
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-800px);}
+}
+</style>
+</head>
+
+<body>
+
+<header>💖 Этот сайт для тебя 💖</header>
+
+<button onclick="toggleMusic()" id="btn">
+    Приятный сюрприз
+  </button>
+
+
+ <audio id="music" src="music.mp3" loop></audio>
+
+
+<div class="gallery">
+    <div class="photo">
+  <img src="тумар/1.jpg">
+  <div class="overlay">Ты умная💙</div>
+</div>
+    <div class="photo">
+  <img src="тумар/10.jpg">
+  <div class="overlay">Ты нежная💖</div>
+</div>
+    <div class="photo">
+  <img src="тумар/3.jpg">
+  <div class="overlay">Ты очаровательна🤍</div>
+</div>
+    <div class="photo">
+  <img src="тумар/4.jpg">
+  <div class="overlay">Ты стильная🧡</div>
+</div>
+    <div class="photo">
+  <img src="тумар/5.jpg">
+  <div class="overlay">Ты притягательная💛</div>
+</div>
+    <div class="photo">
+  <img src="тумар/6.jpg">
+  <div class="overlay">Ты изящная 💚</div>
+</div>
+    <div class="photo">
+  <img src="тумар/7.jpg">
+  <div class="overlay">Ты неповторимая💜</div>
+</div>
+    <div class="photo">
+  <img src="тумар/8.jpg">
+  <div class="overlay">Ты эффектная 💖</div>
+</div>
+    <div class="photo">
+  <img src="тумар/9.jpg">
+  <div class="overlay">Ты красивая💘</div>
+</div>
+    <div class="photo">
+  <img src="тумар/2.jpg">
+  <div class="overlay">Ты сияющая💞</div>
+</div>
+    <div class="photo">
+  <img src="тумар/11.jpg">
+  <div class="overlay">Ты завораживающая 💝</div>
+</div>
+    <div class="photo">
+  <img src="тумар/12.jpg">
+  <div class="overlay">Ты интересная💗</div>
+</div>
+</div>
+
+<div class="message" id="text">
+    Я еще никому не делал сайты, ты единственная❤️
+    Тебе понравился сайт?
+</div>
+<!-- ❤️ КНОПКИ -->
+<div class="buttons">
+    <button id="yesBtn" onclick="yesClick()">Да</button>
+    <button id="noBtn" onmouseover="moveNo()">Нет</button>
+</div>
+<script>
+let yesSize = 1;
+
+function moveNo() {
+    const noBtn = document.getElementById("noBtn");
+
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 300 - 150;
+
+    noBtn.style.transform = `translate(${x}px, ${y}px) scale(0.7)`;
+
+    yesSize += 0.2;
+    document.getElementById("yesBtn").style.transform = `scale(${yesSize})`;
+}
+
+function yesClick() {
+    document.getElementById("text").innerText = "Я рад ❤️";
+    createHearts();
+}
+
+/* 💖 сердечки */
+function createHearts() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerText = "❤️";
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.top = "100vh";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 3000);
+    }, 200);
+}
+</script>
+  <script>
+    const audio = document.getElementById("music");
+    const btn = document.getElementById("btn");
+
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (!isPlaying) {
+        audio.volume = 0;
+        audio.play();
+
+        let volume = 0;
+        const fadeIn = setInterval(() => {
+          if (volume < 1) {
+            volume += 0.05;
+            audio.volume = volume;
+          } else {
+            clearInterval(fadeIn);
+          }
+        }, 200);
+
+        btn.textContent = "Выключить музыку 🔇";
+        isPlaying = true;
+
+      } else {
+        let volume = audio.volume;
+
+        const fadeOut = setInterval(() => {
+          if (volume > 0) {
+            volume -= 0.05;
+            audio.volume = volume;
+          } else {
+            audio.pause();
+            clearInterval(fadeOut);
+          }
+        }, 200);
+
+        btn.textContent = "Включить музыку 💖";
+        isPlaying = false;
+      }
+    }
+    
+  </script>
+</body>
+</html>
